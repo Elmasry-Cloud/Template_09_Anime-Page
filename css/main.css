@@ -1,0 +1,168 @@
+.land{
+    background-image: url(../images/Kakashi\ \(1\).jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: 1;
+}
+.land::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #0000004d;
+    z-index: -1;
+}
+.services{
+    padding: 100px 0;
+}
+.services svg{
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #0d6efd;
+}
+.services .serv{
+    box-shadow: 0px 0px 10px 3px whitesmoke;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: .3s;
+}
+.services .serv:hover{
+    color: white;
+    transform: translateY(-10PX);
+}
+.services .serv::before{
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0d6efd;
+    z-index: -1;
+    transition: .3s;
+}
+.services .serv:hover svg{
+    color: #0d6efd;
+    background-color: white;
+}
+.services .serv:hover::before{
+    top: 0;
+}
+.feature{
+    padding: 50px 0;
+}
+.feature .col-img{
+    background-image: url(../images/Kakashi\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    min-height: 500px;
+}
+.feature svg{
+    font-size: 50px;
+    color: #0d6efd;
+}
+.portfolio{
+    padding: 50px 0;
+}
+.portfolio img{
+    width: 100%;
+    transition: .3s;
+}
+.portfolio .project{
+    overflow: hidden;
+}
+.portfolio .overlay{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #0000004d;
+    opacity: 0;
+    transition: .3s;
+}
+.portfolio .project:hover .overlay{
+    opacity: 1;
+}
+.portfolio .project:hover img{
+    transform: scale(1.2) rotate(-8deg);
+}
+.pricing{
+    padding: 50px 0;
+}
+.pricing h1{
+    border-bottom: 1px solid #ddd;
+}
+.pricing .line svg{
+    color: #0d6efd;
+    
+}
+.pricing .line h5{
+    font-size: 16px;
+    font-weight: bold;
+}
+.price{
+    transition: .3s;
+}
+.price:hover{
+    transform: translateY(-20px);
+}
+.team{
+    padding: 50px 0;
+}
+.team img{
+    border-radius: 50%;
+}
+.team svg{
+    font-size: 25px;
+    cursor: pointer;
+    border-radius: 50%;
+    color: #0d6efd;
+}
+.box{
+    transition: .3s;
+}
+.box:hover{
+    transform: translateY(-20px);
+}
+.blog{
+    padding: 50px 0;
+}
+.blog h3{
+    cursor: pointer;
+    transition: .3s;
+}
+.blog h3:hover{
+    color: #0d6efd;
+}
+.contact{
+    padding: 50px 0;
+}
+form input.form-control{
+    height: 55px;
+}
+form .form-control{
+    border: transparent;
+    border-radius: 0;
+    background-color: #ddd;
+}
+footer{
+    background-color: #333;
+}
+.foot{
+    padding: 60px 0;
+}
+footer .foot li a{
+    transition: .3s;
+    color: #888;
+}
+footer .foot li a:hover{
+    color: white;
+}
